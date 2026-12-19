@@ -41,7 +41,7 @@ The atlas comes with a built-in snapshot, so it works without a Tiiny device. In
 
 1. Enter the device URL (default: `http://tiinyhost.local`) and your Tiiny API key.
 2. Select **Update via API**.
-3. The atlas refreshes its in-browser catalogue using the returned model metadata, including installed and running status. If you choose to remember the key, it also refreshes automatically when opened.
+3. The atlas refreshes its in-browser catalogue using the returned model metadata, including installed and running status, available on-device storage and NPU memory, and active model metadata. If you choose to remember the key, it also refreshes automatically when opened.
 
 Direct browser access depends on your device being reachable and allowing the request via **CORS**. If your browser blocks it, use Option B.
 
@@ -59,8 +59,8 @@ In supported browsers, grant the atlas permission to access a folder (for exampl
 
 - **Included catalogue:** 121 models from a Tiiny Model Store snapshot dated **December 19, 2026**.
 - **Technical fields:** Model Store/API metadata, including supported capabilities, sizes, context windows, and NPU usage when provided.
-- **Device image:** The hero includes an image from [Tiiny’s product page](https://www.tiiny.ai/pages/tiiny-pocket).
-- **Images and external metadata:** Model icons come from the Tiiny store; exact-ID Hugging Face matches supply model-card links and licence metadata where available. New entries without bundled icons use an illustration.
+- **Device image:** The hero is adapted from the project owner’s Tiiny Commander illustration.
+- **Images and external metadata:** Model icons come from the Tiiny store; Every included model has an external reference to an exact repository or a related model or family. Hugging Face configuration fields and model-card metadata appear under Specifications when available. Related sources are labelled separately. New entries without bundled icons use an illustration.
 - **Descriptions and examples:** Explanatory content intended to assist model selection; examples are **illustrative prompts**, not verified outputs from running each model.
 - **Language coverage:** Based on available model descriptions and published model-family information; not every model has a complete, verified language list.
 - **Availability and licenses:** Models, versions, capabilities, usage conditions, and license terms can change. Confirm the current terms before commercial use.
