@@ -2,7 +2,7 @@
 
 **Explore, filter, and compare AI models available in the Tiiny AI Model Store — directly in your browser.**
 
-Tiiny AI Model Store Atlas is a standalone, interactive HTML catalogue designed to help you choose the right model for your task. It includes detailed model profiles, technical specifications, practical use cases, and example prompts. The included snapshot covers **92 models**; you can refresh the catalogue with data from your Tiiny device.
+Tiiny AI Model Store Atlas is a standalone, interactive HTML catalogue designed to help you choose the right model for your task. It includes detailed model profiles, technical specifications, practical use cases, and example prompts. The included snapshot covers **121 models**; you can refresh the catalogue with data from your Tiiny device.
 
 ## 🚀 Live Preview
 
@@ -35,13 +35,13 @@ No Python, dependencies, or web server are needed to browse the built-in catalog
 
 ## 🔄 Update the Model Catalogue
 
-The atlas comes with a built-in snapshot, so it works without a Tiiny device. To update the data, open **API & Data** in the atlas and choose one of these methods:
+The atlas comes with a built-in snapshot, so it works without a Tiiny device. Installation status is unknown until a device snapshot is loaded; no status from the snapshot author’s device is published. To update the data, open **API & Data** in the atlas and choose one of these methods:
 
 **Option A — Connect to your Tiiny device**
 
 1. Enter the device URL (default: `http://tiinyhost.local`) and your Tiiny API key.
 2. Select **Update via API**.
-3. The atlas refreshes its in-browser catalogue using the returned model metadata.
+3. The atlas refreshes its in-browser catalogue using the returned model metadata, including installed and running status. If you choose to remember the key, it also refreshes automatically when opened.
 
 Direct browser access depends on your device being reachable and allowing the request via **CORS**. If your browser blocks it, use Option B.
 
@@ -57,8 +57,9 @@ In supported browsers, grant the atlas permission to access a folder (for exampl
 
 ## 📊 Data & Accuracy
 
-- **Included catalogue:** 92 models from a Tiiny Model Store snapshot dated **November 9, 2026**.
+- **Included catalogue:** 121 models from a Tiiny Model Store snapshot dated **December 19, 2026**.
 - **Technical fields:** Model Store/API metadata, including supported capabilities, sizes, context windows, and NPU usage when provided.
+- **Images and external metadata:** Model icons come from the Tiiny store; exact-ID Hugging Face matches supply model-card links and licence metadata where available. New entries without bundled icons use an illustration.
 - **Descriptions and examples:** Explanatory content intended to assist model selection; examples are **illustrative prompts**, not verified outputs from running each model.
 - **Language coverage:** Based on available model descriptions and published model-family information; not every model has a complete, verified language list.
 - **Availability and licenses:** Models, versions, capabilities, usage conditions, and license terms can change. Confirm the current terms before commercial use.
