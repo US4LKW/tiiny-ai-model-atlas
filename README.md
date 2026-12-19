@@ -59,6 +59,7 @@ In supported browsers, grant the atlas permission to access a folder (for exampl
 
 - **Included catalogue:** 121 models from a Tiiny Model Store snapshot dated **December 19, 2026**.
 - **Technical fields:** Model Store/API metadata, including supported capabilities, sizes, context windows, and NPU usage when provided.
+- **Device image:** The hero includes an image from [Tiiny’s product page](https://www.tiiny.ai/pages/tiiny-pocket).
 - **Images and external metadata:** Model icons come from the Tiiny store; exact-ID Hugging Face matches supply model-card links and licence metadata where available. New entries without bundled icons use an illustration.
 - **Descriptions and examples:** Explanatory content intended to assist model selection; examples are **illustrative prompts**, not verified outputs from running each model.
 - **Language coverage:** Based on available model descriptions and published model-family information; not every model has a complete, verified language list.
