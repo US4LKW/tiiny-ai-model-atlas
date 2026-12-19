@@ -14,10 +14,11 @@ Tiiny AI Model Store Atlas is a standalone, interactive HTML catalogue designed 
 
 ## ✨ Key Features
 
+- **Device dashboard:** Click counts for installed, available, running, and update-ready models. View model disk usage and NPU memory after synchronization.
 - **🔎 Search and smart filters:** Browse by task, model category, capabilities, supported languages, input/output modalities, and more.
 - **↕️ Flexible sorting:** Sort by Model Store order, name, model size, context window, NPU usage, and other available metrics.
 - **📋 Detailed model profiles:** Explore descriptions, strengths, limitations, supported features, and practical example prompts.
-- **⚖️ Model comparison:** Compare up to four models side by side.
+- **⚖️ Model comparison:** Compare up to four models using resource charts, grouped specifications and a differences-only view.
 - **⭐ Favorites:** Keep a shortlist of interesting models in your browser.
 - **🌐 Language-aware discovery:** Filter by language and its intended use, with indications of how well the language information is documented.
 - **🌓 Dark and light themes:** Dark mode by default, with a light-mode option.
@@ -41,7 +42,7 @@ The atlas comes with a built-in snapshot, so it works without a Tiiny device. In
 
 1. Enter the device URL (default: `http://tiinyhost.local`) and your Tiiny API key.
 2. Select **Update via API**.
-3. The atlas refreshes its in-browser catalogue using the returned model metadata, including installed and running status, available on-device storage and NPU memory, and active model metadata. If you choose to remember the key, it also refreshes automatically when opened.
+3. The atlas refreshes its in-browser catalogue using the returned model metadata, including installed and running status, update availability, model storage, NPU memory, TiinyOS version, and active model metadata. If you choose to remember the key, it also refreshes automatically when opened.
 
 Direct browser access depends on your device being reachable and allowing the request via **CORS**. If your browser blocks it, use Option B.
 
@@ -59,7 +60,7 @@ In supported browsers, grant the atlas permission to access a folder (for exampl
 
 - **Included catalogue:** 121 models from a Tiiny Model Store snapshot dated **December 19, 2026**.
 - **Technical fields:** Model Store/API metadata, including supported capabilities, sizes, context windows, and NPU usage when provided.
-- **Device image:** The hero is adapted from the project owner’s Tiiny Commander illustration.
+- **Device image:** The hero is adapted from the project owner’s Tiiny Commander illustration. Category artwork illustrates use cases in the task and example sections.
 - **Images and external metadata:** Model icons come from the Tiiny store; Every included model has an external reference to an exact repository or a related model or family. Hugging Face configuration fields and model-card metadata appear under Specifications when available. Related sources are labelled separately. New entries without bundled icons use an illustration.
 - **Descriptions and examples:** Explanatory content intended to assist model selection; examples are **illustrative prompts**, not verified outputs from running each model.
 - **Language coverage:** Based on available model descriptions and published model-family information; not every model has a complete, verified language list.
